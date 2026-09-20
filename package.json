@@ -5,9 +5,9 @@
   "description": "Full-stack resume screening MVP for fintech recruitment workflows",
   "scripts": {
     "install:all": "npm install && npm install --prefix server && npm install --prefix client",
-    "dev": "concurrently -n server,client -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "dev:server": "npm run dev --prefix server",
-    "dev:client": "npm run dev --prefix client",
+    "dev": "node init && concurrently -n server,client -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "node init && npm run dev --prefix server",
+    "dev:client": "node init && npm run dev --prefix client",
     "samples": "npm run samples --prefix server"
   },
   "devDependencies": {

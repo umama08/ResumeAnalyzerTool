@@ -4,8 +4,8 @@
   "private": true,
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon --ignore data/ --ignore uploads/ --ignore samples/ --ignore db.json server.js",
-    "start": "node server.js",
+    "dev": "node init && nodemon --ignore data/ --ignore uploads/ --ignore samples/ --ignore db.json server.js",
+    "start": "node init && node server.js",
     "samples": "node scripts/generate-samples.js",
     "test": "node scripts/self-check.js"
   },
